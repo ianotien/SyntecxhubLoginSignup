@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "836893365012",
+    "project_id": "syntecxhubloginsignup",
+    "storage_bucket": "syntecxhubloginsignup.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:836893365012:android:4d5eefad548e903a472801",
+        "android_client_info": {
+          "package_name": "com.ian.syntecxhubloginsignup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSZbQjo3yumm7rtchyaXArnU77gANltEw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
